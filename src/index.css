@@ -1,0 +1,55 @@
+body {
+  font-family: sans-serif;
+}
+
+main {
+  width: min(90%, 800px);
+  margin: 30px auto;
+}
+h1 {
+  text-align: center;
+}
+.genre-container {
+  padding: 1em;
+  border-radius: 0.5em;
+  background-color: #f0f0f0;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  transition: all 0.2s ease-in-out;
+  flex-wrap: wrap;
+}
+
+button {
+  background-color: #d8d8d8;
+  padding: 0.5em 0.8em;
+  border-radius: 0.5em;
+  border: none;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+button:active {
+  scale: 0.95;
+}
+
+table {
+  width: 100%;
+  margin-top: 30px;
+}
+
+table,th,td {
+  border: 1px solid #f0f0f0;
+  border-collapse: collapse;
+  padding: 0.5em;
+
+}
+tr:first-child {
+  background-color: #f0f0f0;
+  text-transform: capitalize;
+  text-align: left;
+}
+tr:hover {
+  background-color: #f0f0f0;
+}
